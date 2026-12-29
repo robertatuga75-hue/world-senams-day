@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>World Senam’s Day</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Caveat:wght@500;700&family=Figtree:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="locked">
+    <!-- ============ GATE ============ -->
+    <section id="gate">
+      <svg class="globe" viewBox="0 0 300 300" aria-hidden="true">
+        <defs>
+          <path
+            id="ring"
+            d="M150,150 m-128,0 a128,128 0 1,1 256,0 a128,128 0 1,1 -256,0"
+          />
+        </defs>
+        <g class="ring">
+          <text>
+            <textPath href="#ring" textLength="800">
+              World Senam’s Day ✦ World Senam’s Day ✦ World Senam’s Day ✦
+            </textPath>
+          </text>
+        </g>
+        <circle cx="150" cy="150" r="96" class="sphere" />
+        <ellipse cx="150" cy="150" rx="96" ry="38" class="line" />
+        <ellipse cx="150" cy="150" rx="38" ry="96" class="line" />
+        <ellipse cx="150" cy="150" rx="68" ry="96" class="line" />
+        <line x1="54" y1="150" x2="246" y2="150" class="line" />
+        <line x1="150" y1="54" x2="150" y2="246" class="line" />
+        <path d="M112 128 Q150 66 192 142" class="arc" />
+        <circle cx="112" cy="128" r="4.5" class="dot" />
+        <circle cx="192" cy="142" r="4.5" class="dot pulse" />
+      </svg>
+      <h1>World Senam’s Day</h1>
+      <p class="gate-date">30 December</p>
+      <button id="openBtn" type="button" class="btn">Open</button>
+    </section>
+
+    <!-- ============ JOURNEY BAR (fills in as she plays) ============ -->
+    <nav id="journey" hidden aria-label="Journey progress">
+      <div class="track" id="track"></div>
+      <p id="where"></p>
+    </nav>
+
+    <main id="site" hidden>
+      <!-- ============ WELCOME ============ -->
+      <section class="welcome">
+        <p class="small">Today the whole world celebrates one person.</p>
+        <h2>Happy birthday, Senam.</h2>
+        <p class="lead">
+          I made you an adventure. Six stops, a memory at each one, and a
+          question to answer before you collect your stamp. No skipping 😌
+        </p>
+        <button id="startBtn" type="button" class="btn">
+          Start the journey
+        </button>
+      </section>
+
+      <!-- ======================================================
+       STOPS. Edit the words inside each <p>.
+       Photos/videos and questions are edited in script.js
+       ====================================================== -->
+
+      <!-- STOP 1 -->
+      <section
+        class="stage"
+        id="stage1"
+        data-stage="1"
+        data-title="Departure Lounge"
+        data-wall="crisp"
+        hidden
+      >
+        <div class="stage-inner">
+          <h2>Departure Lounge</h2>
+          <div class="story">
+            <p>
+              Every adventure has a starting point. Ours was a movie night, the
+              one where a fling began that was never supposed to turn into
+              anything i remember you bruised my ego that time but it was worht
+              it😭😭😭.
+            </p>
+            <p>
+              This isn’t that night. This is a later one the one the movie
+              wasn't loading, when we used the projector’s light to put our
+              shadows on the wall. By then it had stopped being a fling, and I
+              think the shadows knew it before we said it out loud. i wanted to
+              add the kissing vid but i was getting error😭😭
+            </p>
+          </div>
+          <div class="quiz" data-quiz="1"></div>
+        </div>
+      </section>
+
+      <!-- STOP 2 -->
+      <section
+        class="stage"
+        id="stage2"
+        data-stage="2"
+        data-title="Little Firsts"
+        hidden
+      >
+        <div class="stage-inner">
+          <h2>Little Firsts</h2>
+          <div class="story">
+            <p>
+              Our first video call. Our first date. Our first picture together.
+              You hid your face in half of them, and I kept every single
+              one...'Robert delete it'...tsww.
+            </p>
+          </div>
+          <div class="media" data-media="2"></div>
+          <div class="quiz" data-quiz="2"></div>
+        </div>
+      </section>
+
+      <!-- STOP 3 -->
+      <section
+        class="stage"
+        id="stage3"
+        data-stage="3"
+        data-title="Kitchen &amp; Games"
+        hidden
+      >
+        <div class="stage-inner">
+          <h2>Kitchen &amp; Games</h2>
+          <div class="story">
+            <p>
+              You cooked for me. We tried trends we had no business trying. And
+              you kept winning because i let you, which I will never admit out
+              loud.
+            </p>
+          </div>
+          <div class="media" data-media="3"></div>
+          <div class="quiz" data-quiz="3"></div>
+        </div>
+      </section>
+
+      <!-- STOP 4 -->
+      <section
+        class="stage"
+        id="stage4"
+        data-stage="4"
+        data-title="Soft Spot"
+        hidden
+      >
+        <div class="stage-inner">
+          <h2>Soft Spot</h2>
+          <div class="story">
+            <p>
+              No plans, no camera angles, nothing special going on. Just us.
+              These are the moments I’d pick over any trip anywhere. I was so
+              shy we had to let Jennessa leave yet the video wasn't all that but
+              it was perfect
+            </p>
+          </div>
+          <div class="media" data-media="4"></div>
+          <div class="quiz" data-quiz="4"></div>
+        </div>
+      </section>
+
+      <!-- STOP 5: THE LETTER (edit the essay here, each <p> is one paragraph) -->
+      <section
+        class="stage"
+        id="stage5"
+        data-stage="5"
+        data-title="The Letter"
+        data-wall="blur"
+        hidden
+      >
+        <div class="stage-inner wide">
+          <article class="letter">
+            <p>Senam,</p>
+
+            <p>
+              I don’t know how to start this, so I’ll start where it started:
+              one movie night. That’s all it was supposed to be. One night, a
+              bit of fun..ego bruised, a fling. That’s what I told myself. and
+              you told yourelf same too
+            </p>
+
+            <p>
+              Then somehow it became talking every day..like every single day
+              over phone, fighting like siblings and laughing about it after, me
+              pulling you close even when you were already close. It became the
+              heart-to-heart we had where we each brought out our favourite
+              moments, and I remember when you we're leaving for Nigeria, you
+              stayed up texting me that you missed me. I saw them all in the
+              morning, and that’s when I knew I wasn’t just getting used to you.
+              I was falling for you.
+            </p>
+
+            <p>
+              I skipped work the morning you left for Nigeria, just to say
+              goodbye properly. I didn’t even have to think about it. Nothing
+              else that day mattered more.
+            </p>
+
+            <p>
+              This year wasn’t perfect, and we both know it. But you stayed. You
+              told me the truth even when it cost you, and you let me try again.
+              I don’t take that lightly, and I won’t forget it. I want to be the
+              person you feel safe with, the way you make me feel safe to be
+              soft.
+            </p>
+
+            <p>
+              On your birthday, I hope life is gentle with you. I hope you get
+              all the love you deserve, that your internship opens doors, and
+              that every dream you keep quiet comes true one by one. And I hope
+              I’m there for as many of those moments as I can be.
+            </p>
+
+            <p class="sign">
+              Happy birthday, my love.<br /><span>BabyBob</span>
+            </p>
+          </article>
+          <div class="quiz" data-quiz="5"></div>
+        </div>
+      </section>
+
+      <!-- STOP 6: HOME -->
+      <section
+        class="stage"
+        id="stage6"
+        data-stage="6"
+        data-title="Home"
+        data-wall="crisp"
+        hidden
+      >
+        <div class="stage-inner">
+          <h2>Home</h2>
+          <p class="lead">You made it. Here’s your passport.</p>
+          <div id="passport" class="passport-row"></div>
+
+          <h3>Why I choose you</h3>
+          <ul class="why">
+            <li>
+              Because you’re the first person I want to tell everything, the
+              good and the heavy.
+            </li>
+            <li>Because you make me feel safe enough to be soft.</li>
+            <li>Because you make ordinary days feel special.</li>
+            <li>Because you’re honest with me even when it’s hard.</li>
+            <li>
+              Because when I picture my days, you’re the one I want in them.
+            </li>
+          </ul>
+
+          <h3>A prayer for you</h3>
+          <p class="prayer">
+            Lord, thank you for Senam. I don’t take her for granted one bit.
+            Cover her this new year, wherever she goes. Give her peace, good
+            health, and open doors. Keep her safe and sharp, and let her shine
+            the way you made her to shine. And bring us together soon. In Jesus’
+            name, amen. 🙏🏽
+          </p>
+
+          <p class="sign final">
+            Happy World Senam’s Day.<br /><span>Love, BabyBob 🖤</span>
+          </p>
+
+          <button id="sendBtn" type="button" class="btn">
+            Send my answers to BabyBob
+          </button>
+          <p id="sendNote" class="small"></p>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
